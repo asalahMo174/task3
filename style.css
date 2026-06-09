@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f6f8;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ff9800;
+    transform: scale(1.1);
+}
+
+/* HERO */
+.hero {
+    position: relative;
+}
+
+.hero img {
+    width: 100%;
+    height: 90vh;
+    object-fit: cover;
+    filter: brightness(0.5);
+    transition: 0.5s;
+}
+
+.hero img:hover {
+    transform: scale(1.05);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+.hero button.btn-hero {
+    padding: 15px 30px;
+    border: none;
+    background: #ff9800;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-hero:hover {
+    background: #e67e22;
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* BUTTONS */
+.btn {
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #ff9800, #ff5722);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 10%;
+    display: flex;
+    gap: 50px;
+}
+
+.about img {
+    width: 45%;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.about img:hover {
+    transform: scale(1.05);
+}
+
+/* COURSES */
+.courses {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.course {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .15);
+    transition: 0.5s;
+}
+
+.course:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .25);
+}
+
+.course .img-container {
+    overflow: hidden;
+}
+
+.course img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.course img:hover {
+    transform: scale(1.1);
+}
+
+/* TRAINERS */
+.trainers {
+    padding: 80px 8%;
+    background: white;
+    text-align: center;
+}
+
+.trainer-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.trainer {
+    background: #fdfdfd;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.trainer:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.trainer img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+
+.trainer img:hover {
+    transform: scale(1.1);
+}
+
+/* GALLERY */
+.gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 8%;
+    background: #203a43;
+    color: white;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+.courses-container {
+    position: relative;
+    display: inline-block;
+}
+
+.courses-btn {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.courses-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Dropdown hidden by default */
+.courses-dropdown {
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    width: 400px;
+}
+
+/* Show dropdown on hover of container */
+.courses-container:hover .courses-dropdown {
+    display: block;
+}
+
+.course-card {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.course-card:hover {
+    transform: scale(1.05);
+}
+
+.course-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.course-card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 18px;
+}
+
+.course-card p {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #555;
+}
